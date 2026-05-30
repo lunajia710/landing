@@ -1,0 +1,29 @@
+.card {
+  background-color: white;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  border-radius: 5px;
+  margin: 10px;
+  height: 300px;
+  width:200px;
+}
+
+.card img {
+  width: 150px;
+}
+
+.card p {
+  color: gray;
+}
+
+.cards {
+  display:flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}

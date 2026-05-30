@@ -1,0 +1,24 @@
+.footer {
+  background-color: #212121;
+  background-size: cover;
+  height: 100px;
+  text-align: center;
+  padding: 60px;
+}
+
+.footer p {
+  color: #AECFDF;
+}
+
+.footer .text-center{
+  text-align: center;
+}
+
+.footer a{
+  font-size: 30px;
+  color:	#1db954;
+}
+
+.footer .fas{
+  color:red;
+}
